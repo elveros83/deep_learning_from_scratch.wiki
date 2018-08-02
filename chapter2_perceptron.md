@@ -17,3 +17,6 @@
 2.7 정리  
 
 ---
+# 2.1 퍼셉트론이란?  
+![](https://www.google.co.kr/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8-Mirtc3cAhUc8rwKHTfGBV0QjRx6BAgBEAU&url=http%3A%2F%2Fm.blog.naver.com%2Fkhinv%2F220996414352&psig=AOvVaw2u80QgkuuZQ7sEHcbt4z3T&ust=1533266602265957)
+
